@@ -1,0 +1,12 @@
+{
+  "name": "tinylink",
+  "version": "1.0.0",
+  "description": "Simple URL shortener/redirector",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["url", "shortener", "redirect"],
+  "license": "MIT"
+}
